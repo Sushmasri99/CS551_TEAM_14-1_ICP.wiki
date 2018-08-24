@@ -46,4 +46,9 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/ionic.JPG)
 
+## **NODE**
+* DOWNLOAD NODE 10.9.0
+* IT IS JAVASCRPIT RUNTIME ENVIRNONMENT THAT EXECUTES JAVASCRIPT CODE OUTSIDE BROWSER
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/node.JPG)
+
 
