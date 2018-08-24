@@ -16,9 +16,13 @@
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/zenhub.PNG)
 
 **## ANDROID STUDIO**
-DOWNLOAD THE L
+* DOWNLOAD THE ANDROID STUDIO VERSION 3.1.4
+* THIS HELPS IN BUILDING THE APPS.
 
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/android%20studio.JPG)
+
+**## BRACKETS**
+* DOWNLOAD BRACKETS 1.13
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/brackets.JPG)
