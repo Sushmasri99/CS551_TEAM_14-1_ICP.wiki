@@ -2,7 +2,7 @@
 * CLASS ID: 48
 * STUDENT ID: 16273359
 
-**## GITHUB**
+## **GITHUB**
 
 * DOWNLOAD GITHUB DESKTOP APP 
 * CREATE AN ACCOUNT TO ACCESS
@@ -10,19 +10,19 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/github.PNG)
 
-**## ZENHUB**
+## **ZENHUB**
 * ZENHUB IS PROJECT MANAGMENT WITHIN GITHUB
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/zenhub.PNG)
 
-**## ANDROID STUDIO**
+## **ANDROID STUDIO**
 * DOWNLOAD THE ANDROID STUDIO VERSION 3.1.4
 * THIS HELPS IN BUILDING THE APPS.
 
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/android%20studio.JPG)
 
-**## BRACKETS**
+## **BRACKETS**
 * DOWNLOAD BRACKETS 1.13
 * BRACKETS ARE USED FOR TEXT EDITING AND UNDERSTANDING OF WED DESIGNING
 
@@ -35,7 +35,7 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/creatly.JPG)
 
-**## WEBSTROM**
+## **WEBSTROM**
 * DOWNLOAD WEBSTROM 2018.2.2
 * WEBSTROM IS AN INTEGRATED DEVELOPMENT ENVIRNONMENT
 * WEBSTROM IS SUPPORTED BY JET BEANS.
