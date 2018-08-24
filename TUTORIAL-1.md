@@ -24,5 +24,11 @@
 
 **## BRACKETS**
 * DOWNLOAD BRACKETS 1.13
+* BRACKETS ARE USED FOR TEXT EDITING AND UNDERSTANDING OF WED DESIGNING
+
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/brackets.JPG)
+
+## **CREATLY**
+* CREATLY IS USED FOR DESIGNING MODELLING DIAGRAMS
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/creatly.JPG)
