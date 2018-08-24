@@ -40,3 +40,10 @@
 * WEBSTROM IS AN INTEGRATED DEVELOPMENT ENVIRNONMENT
 * WEBSTROM IS SUPPORTED BY JET BEANS.
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/webstrome.JPG)
+
+## **IONIC**
+* IONIC FRAMEWORK IS USE TO RUN A PARTICULAR APPLICATION BOTH ON WEB AND MOBILE PLATFORM
+
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/photos/ionic.JPG)
+
+
