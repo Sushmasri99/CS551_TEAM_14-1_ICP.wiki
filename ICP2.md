@@ -1,4 +1,4 @@
-# **WEATHER**
+# **WEATHER APPLICATION**
 
 [sourcecode](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/tree/master/icp2/source)
 
@@ -19,6 +19,7 @@
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/src.JPG)
 
 * CSS: CASCADING STYLE SHEETS USED TO STYLE THE DOCUMENT. FOR EXAMPLE: FONT TEXT,SIZE,COLOR.
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/css.JPG)
 
 
 
