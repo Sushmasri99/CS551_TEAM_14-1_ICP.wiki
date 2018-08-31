@@ -1,3 +1,8 @@
+# **TEAM DETAILS**
+* NAME: SUSHMASRI SURAPANENI
+* CLASS ID: 48
+* TEAM: 14
+
 # **WEATHER APPLICATION**
 
 [sourcecode](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/tree/master/icp2/source)
@@ -16,8 +21,10 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/ks.JPG)
 
+
+
 ## **SOURCE CODE**
-* **HTML**: IT IS THE BASIC CODE WRITTEN TO DEVELOP THE WEB PAGE
+* **HTML**: HYPERTEXT MARKUP LANGUAGE IT IS THE BASIC CODE WRITTEN TO DEVELOP THE WEB PAGE
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/src.JPG)
 
@@ -32,6 +39,8 @@
 
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/js.JPG)
 
+# **REFERENCE**
+[reference](https://jsfiddle.net/meghanagabhushan/t0fn3a6h/)
 
 
 
