@@ -15,7 +15,11 @@
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/ks.JPG)
 
 ## **SOURCE CODE**
-HTML: IT IS THE BASIC CODE WRITTEN TO DEVELOP THE WEB PAGE
+* HTML: IT IS THE BASIC CODE WRITTEN TO DEVELOP THE WEB PAGE
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp2/documentation/src.JPG)
+
+* CSS: CASCADING STYLE SHEETS USED TO STYLE THE DOCUMENT. FOR EXAMPLE: FONT TEXT,SIZE,COLOR.
+
 
 
 
