@@ -14,6 +14,11 @@ ANGULAR JS: JAVA SCRIPT IS USED TO RUN THE APPLICATION AND IS A EXTENTION FOR HT
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp3/documentation/C6.JPG)
 
 CSS: CASCADING STYLE SHEETS IS USED TO STYLE THE WEBPAGES
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp3/documentation/C7.JPG)
+
+## **OUTPUT**
+THIS IS THE OUTPUT PRODUCED FROM THE FOLLOWING CODE.
+
 
 
 
