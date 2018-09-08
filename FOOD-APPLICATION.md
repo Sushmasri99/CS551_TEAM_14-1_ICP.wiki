@@ -24,6 +24,7 @@ IF THE INPUT IS GIVEN AS "WHOLE CHICKEN", CALORIES AND WEIGHT OF THE ITEM ARE CA
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp3/documentation/C2.JPG)
 
 CONVERTING TEXT TO AUDIO
+![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp3/documentation/C3.JPG)
 
 
 IF THE INPUT IS GIVEN AS "TURKEY"
