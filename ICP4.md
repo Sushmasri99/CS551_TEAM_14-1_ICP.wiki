@@ -16,6 +16,7 @@
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp4/Documentation/login%20design.PNG)
 
 
+
 * AFTER ENTERING THE PASSWORD A TEXTBOX WILL BE CREATED TO ENTER THE TEXT THAT IS TO BE TRANSLATED
 
 
