@@ -8,5 +8,9 @@
 ![](https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp4/Documentation/Emulator.PNG)
 
 * CREATE A LOGIN PAGE CONSISTING OF USERNAME AND PASSWORD
+https://github.com/Sushmasri99/CS551_TEAM_14-1_ICP/blob/master/icp4/Documentation/Login.PNG
+
+ENTER THE USERNAME AND PASSWORD
+
 
 
